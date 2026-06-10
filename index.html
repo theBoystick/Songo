@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="msg">Joueur Sud commence</div>
+    <div class="plateau">
+        <img src="songo.png" alt="Songo">
+        <div class="grenier gauche" id="grenier-sud">0</div>
+        <div class="grenier droite" id="grenier-nord">0</div>
+        <div class="case nord" id="n0" onclick="jouer(0)">5</div>
+        <div class="case nord" id="n1" onclick="jouer(1)">5</div>
+        <div class="case nord" id="n2" onclick="jouer(2)">5</div>
+        <div class="case nord" id="n3" onclick="jouer(3)">5</div>
+        <div class="case nord" id="n4" onclick="jouer(4)">5</div>
+        <div class="case nord" id="n5" onclick="jouer(5)">5</div>
+        <div class="case nord" id="n6" onclick="jouer(6)">5</div>
+        <div class="case sud" id="s0" onclick="jouer(7)">5</div>
+        <div class="case sud" id="s1" onclick="jouer(8)">5</div>
+        <div class="case sud" id="s2" onclick="jouer(9)">5</div>
+        <div class="case sud" id="s3" onclick="jouer(10)">5</div>
+        <div class="case sud" id="s4" onclick="jouer(11)">5</div>
+        <div class="case sud" id="s5" onclick="jouer(12)">5</div>
+        <div class="case sud" id="s6" onclick="jouer(13)">5</div>
+    </div>
+    <button onclick="recommencer()">Recommencer</button>
+    <script src="app.js"></script>
+</body>
+
+</html>
