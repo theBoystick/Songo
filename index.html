@@ -1,25 +1,15 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Songo</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-
-<!-- Écran de choix du joueur -->
-<div id="choix">
-    <h2>Songo - Multijoueur</h2>
-    <p>Quel joueur êtes-vous ?</p>
-    <button onclick="choisir('Sud')">🟡 Joueur Sud (commence)</button>
-    <button onclick="choisir('Nord')">⚪ Joueur Nord</button>
-</div>
-
-<!-- Jeu principal (caché au départ) -->
-<div id="jeu" style="display:none">
-    <div id="role-info"></div>
-    <div id="msg">En attente...</div>
+    <div id="msg">Joueur Sud commence</div>
     <div class="plateau">
         <img src="songo.png" alt="Songo">
         <div class="grenier gauche" id="grenier-sud">0</div>
@@ -40,8 +30,7 @@
         <div class="case sud" id="s6" onclick="jouer(13)">5</div>
     </div>
     <button onclick="recommencer()">Recommencer</button>
-</div>
-
-<script src="app.js"></script>
+    <script src="app.js"></script>
 </body>
+
 </html>

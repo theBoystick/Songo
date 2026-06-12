@@ -10,54 +10,11 @@ body {
     padding: 20px;
 }
 
-/* Écran de choix du joueur */
-#choix {
-    text-align: center;
-    margin-top: 100px;
-}
-#choix h2 { font-size: 28px; margin-bottom: 10px; color: #e8a735; }
-#choix p  { color: #aaa; margin-bottom: 30px; }
-#choix button {
-    display: block;
-    width: 250px;
-    margin: 10px auto;
-    padding: 15px;
-    font-size: 16px;
-    font-weight: bold;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    background: #333;
-    color: #fff;
-    transition: background 0.2s;
-}
-#choix button:hover { background: #e8a735; color: #1a1a1a; }
-
-/* Bandeau rôle du joueur */
-#role-info {
-    background: #e8a735;
-    color: #1a1a1a;
-    font-weight: bold;
-    padding: 6px 20px;
-    border-radius: 20px;
-    margin-bottom: 10px;
-    font-size: 14px;
+.plateau {
+    position: relative;
+    display: inline-block;
 }
 
-/* Message d'état */
-#msg {
-    background: rgba(0,0,0,0.7);
-    border-left: 4px solid #e8a735;
-    padding: 10px 20px;
-    margin-bottom: 15px;
-    border-radius: 4px;
-    font-size: 16px;
-}
-
-.plateau { position: relative; display: inline-block; }
-.plateau img { max-width: 800px; width: 100%; display: block; border-radius: 8px; }
-
-/* Cases du plateau */
 .case {
     position: absolute;
     width: 7.5%;
@@ -72,23 +29,59 @@ body {
     font-weight: bold;
     font-size: 14px;
     color: #fff;
-    background: rgba(0,0,0,0.3);
+    background: rgba(0, 0, 0, 0.3);
     transition: all 0.2s;
 }
-.case:hover { border-color: #e8a735; background: rgba(232,167,53,0.3); box-shadow: 0 0 12px rgba(232,167,53,0.6); }
 
-.nord { top: 37.5%; }
-.sud  { top: 64.5%; }
+.case:hover {
+    border-color: #e8a735;
+    background: rgba(232, 167, 53, 0.3);
+    box-shadow: 0 0 12px rgba(232, 167, 53, 0.6);
+}
 
-#n0, #s0 { left: 23.5%; }
-#n1, #s1 { left: 32.5%; }
-#n2, #s2 { left: 42.0%; }
-#n3, #s3 { left: 50.8%; }
-#n4, #s4 { left: 59.8%; }
-#n5, #s5 { left: 68.8%; }
-#n6, #s6 { left: 77.8%; }
+.nord {
+    top: 37.5%;
+}
 
-/* Greniers (scores capturés) */
+.sud {
+    top: 64.5%;
+}
+
+#n0,
+#s0 {
+    left: 23.5%;
+}
+
+#n1,
+#s1 {
+    left: 32.5%;
+}
+
+#n2,
+#s2 {
+    left: 42.0%;
+}
+
+#n3,
+#s3 {
+    left: 50.8%;
+}
+
+#n4,
+#s4 {
+    left: 59.8%;
+}
+
+#n5,
+#s5 {
+    left: 68.8%;
+}
+
+#n6,
+#s6 {
+    left: 77.8%;
+}
+
 .grenier {
     position: absolute;
     top: 50%;
@@ -97,10 +90,15 @@ body {
     font-weight: bold;
     color: #e8a735;
 }
-.gauche { left: 13%; }
-.droite { left: 90%; }
 
-/* Bouton Recommencer */
+.gauche {
+    left: 13%;
+}
+
+.droite {
+    left: 90%;
+}
+
 button {
     margin-top: 20px;
     background: #333;
@@ -112,4 +110,8 @@ button {
     font-size: 14px;
     font-weight: bold;
 }
-button:hover { background: #e8a735; color: #1a1a1a; }
+
+button:hover {
+    background: #e8a735;
+    color: #1a1a1a;
+}
